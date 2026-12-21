@@ -14,12 +14,12 @@ venv/
 env/
 
 # Datasets, model weights, checkpoints, and binary artifacts (excluded by design)
-data/
-datasets/
-artifacts/
-checkpoints/
-runs/
-models/
+/data/
+/datasets/
+/artifacts/
+/checkpoints/
+/runs/
+/models/
 *.pt
 *.pth
 *.bin
