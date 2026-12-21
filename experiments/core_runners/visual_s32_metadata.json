@@ -1,0 +1,29 @@
+{
+  "selected_C": 0.25,
+  "val_summary": {
+    "parents": 1200,
+    "correct_parents": 726,
+    "on_time_correct_parents": 726,
+    "on_time_correct_pct": 60.5,
+    "strict_correct_pct": 60.5,
+    "p95_s": 0.132842,
+    "cvar95_s": 0.145789,
+    "terminated": 1200,
+    "rejected": 0,
+    "censored": 0
+  },
+  "test_summary": {
+    "parents": 480,
+    "correct_parents": 324,
+    "on_time_correct_parents": 324,
+    "on_time_correct_pct": 67.5,
+    "strict_correct_pct": 67.5,
+    "p95_s": 0.19161,
+    "cvar95_s": 0.223108,
+    "terminated": 480,
+    "rejected": 0,
+    "censored": 0
+  },
+  "mean_decision_ms": 2.597934380173683,
+  "p95_decision_ms": 2.9514428228139877
+}

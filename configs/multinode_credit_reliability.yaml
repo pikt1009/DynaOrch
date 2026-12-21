@@ -1,0 +1,16 @@
+seed: 2026
+cpu_threads: 4
+quality_budget_fraction: 1.0
+credit_reliability: true
+epochs: 8
+episodes_per_epoch: 4
+group_size: 4
+update_epochs: 4
+warmstart_epochs: 0
+teacher_quality_calibration_rounds: 8
+quality_dual_initial: 1.0
+quality_dual_maximum: 100.0
+quality_training_reference: same_stream
+teacher_quality_source: world_model
+teacher_score_prior: true
+learning_rate: 0.0003

@@ -1,0 +1,17 @@
+seed: 2026
+cpu_threads: 4
+dataset_sha256: d12f7b85b4b12c103ad4a741cdadc26939fc9843a12dd5f81037cf1a7ca56f95
+world_model_checkpoint: artifacts/multinode/residual_cpu_audit_20261016/rssm_seed2026/best.pt
+history: 8
+horizon: 4
+hidden: 32
+latent: 8
+# Legacy trusted_only mode; training_pattern_prior uses an exact H<=4 tree.
+beam_width: 4
+epochs: 50
+batch_size: 128
+learning_rate: 0.001
+patience: 8
+beta: 0.001
+enable_probe: true
+future_authorization: training_pattern_prior

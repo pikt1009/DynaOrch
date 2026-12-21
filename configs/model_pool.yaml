@@ -1,0 +1,31 @@
+# Model Pool Configuration
+
+candidates:
+  - level: 0
+    reference: {repo_id: "Qwen/Qwen3-0.6B", quantization: "bf16"}
+    efficient: {repo_id: "Qwen/Qwen3-0.6B-GPTQ-Int8", quantization: "gptq"}
+
+  - level: 1
+    reference: {repo_id: "Qwen/Qwen3-1.7B", quantization: "bf16"}
+    efficient: {repo_id: "Qwen/Qwen3-1.7B-GPTQ-Int8", quantization: "gptq"}
+
+  - level: 2
+    reference: {repo_id: "Qwen/Qwen3-4B", quantization: "bf16"}
+    efficient: {repo_id: "Qwen/Qwen3-4B-AWQ", quantization: "awq"}
+
+  - level: 3
+    reference: {repo_id: "Qwen/Qwen3-8B", quantization: "bf16"}
+    efficient: {repo_id: "Qwen/Qwen3-8B-AWQ", quantization: "awq"}
+
+support_models:
+  embedding: "sentence-transformers/all-MiniLM-L6-v2"
+  safety_guard: "Qwen/Qwen3Guard-Gen-0.6B"
+
+decoding_protocol:
+  thinking_mode: false
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
+  gsm8k_max_new_tokens: 512
+  mbpp_max_new_tokens: 512
+  stop_on_eos: true

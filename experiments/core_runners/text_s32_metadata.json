@@ -1,0 +1,64 @@
+{
+  "selected_config_name": "cfg_05_est_rssm",
+  "selected_config": {
+    "H": 4,
+    "N": 32,
+    "w_L": 0.03,
+    "q_bonus": 0.0,
+    "lam0": 0.15,
+    "eta": 0.45,
+    "delta_dl": 0.2,
+    "beta_b": 0.9,
+    "eta_lam": 0.03,
+    "future_w": 0.35,
+    "s_rssm_w": 0.15,
+    "temp_ot": 1.5,
+    "l_tail_mult": 1.0,
+    "res_scale": 0.5
+  },
+  "use_K": 3,
+  "rssm_b0": [
+    0.11468027532100677,
+    0.3468702435493469,
+    0.5515568852424622,
+    0.467399924993515
+  ],
+  "fit_summary": {
+    "parents": 1215,
+    "correct_parents": 1016,
+    "on_time_correct_parents": 840,
+    "on_time_correct_pct": 69.135802,
+    "strict_correct_pct": 83.621399,
+    "p95_s": 24.053692,
+    "cvar95_s": 30.441154,
+    "terminated": 1215,
+    "rejected": 0,
+    "censored": 0
+  },
+  "check_summary": {
+    "parents": 413,
+    "correct_parents": 378,
+    "on_time_correct_parents": 307,
+    "on_time_correct_pct": 74.33414,
+    "strict_correct_pct": 91.525424,
+    "p95_s": 20.754537,
+    "cvar95_s": 24.132884,
+    "terminated": 413,
+    "rejected": 0,
+    "censored": 0
+  },
+  "gsm8k_subset_summary": {
+    "parents": 344,
+    "correct_parents": 326,
+    "on_time_correct_parents": 252,
+    "on_time_correct_pct": 73.255814,
+    "strict_correct_pct": 94.767442,
+    "p95_s": 20.840829,
+    "cvar95_s": 26.074916,
+    "terminated": 344,
+    "rejected": 0,
+    "censored": 0
+  },
+  "mean_decision_ms": 6.854963360340774,
+  "p95_decision_ms": 7.803837954998016
+}

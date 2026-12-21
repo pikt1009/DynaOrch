@@ -1,0 +1,15 @@
+schema_version: "1.0"
+model_lock: "models/model_lock.json"
+hardware_target: "autodl-rtx4080super-vgpu32"
+location: "cloud"
+device: "cuda"
+warmup_runs: 3
+measurement_runs: 10
+batch_size: 1
+max_new_tokens: 64
+energy_source: "unavailable"
+test_prompts:
+  - "What is 15 multiplied by 24?"
+  - "Solve the equation: 2x^2 + 5x - 3 = 0"
+  - "Write a Python function that returns the Fibonacci sequence."
+  - "Explain recursion with one concrete example."

@@ -1,0 +1,18 @@
+seed: 2026
+cpu_threads: 4
+quality_ridge: 1.0
+probe_queue_budget_s: 2.0
+probe_budget_s: 2.0
+joint_weight: 1.0
+quality_weight: 0.5
+latency_weight: 0.1
+switch_weight: 0.05
+deadline_softness_s: 1.0
+scope: diagnostic_controls_not_wmsched_or_sota
+topologies:
+  resident_single:
+    service_multiplier: 1.0
+    network_rtt_s: 0.0
+  resident_two_capacity_matched:
+    service_multiplier: 2.0
+    network_rtt_s: 0.0

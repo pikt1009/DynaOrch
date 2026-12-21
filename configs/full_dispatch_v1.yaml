@@ -1,0 +1,15 @@
+seed: 20261028
+hidden_dim: 64
+head_variant: compressed
+candidate: 2
+teacher_positions: 128
+warmstart_epochs: 80
+checkpoint_every: 20
+batch_size: 64
+learning_rate: 0.001
+grpo_epochs: 4
+groups_per_epoch: 8
+group_size: 4
+update_epochs: 4
+grpo_learning_rate: 0.0003
+epsilon: 0.2

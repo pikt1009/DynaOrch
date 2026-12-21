@@ -1,0 +1,17 @@
+seed: 2026
+model_lock: "models/model_lock.json"
+epochs: 50
+learning_rate: 0.0003
+weight_decay: 0.0001
+dropout: 0.1
+hidden_dims: [512, 128]
+early_stopping_patience: 8
+
+max_probe_tokens: 20
+# --calibrate-only applies these caps per task, not just to the mixed dataset.
+# Its severe-rate cap excludes bot; bot misses and false-bot predictions are separate guards.
+max_probe_rate: 0.40
+max_severe_underestimation_rate: 0.075
+selection_metric: "cascade_macro_f1"
+
+# Output-token priors are read from the frozen V6 checkpoint.

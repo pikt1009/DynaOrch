@@ -1,0 +1,35 @@
+seed: 2026
+profiles: artifacts/profiles/autodl_rtx4080super_vgpu32.parquet
+trace: data/processed/burstgpt/trace.parquet
+stage1_checkpoint: runs/difficulty/final_v6/best.pt
+stage2_checkpoint: runs/difficulty/stage2_categorical_v1/best.pt
+difficulty_cache_dir: artifacts/difficulty/feature_cache_v6
+data_root: data/processed
+train:
+  outcomes:
+    - artifacts/outcomes/gsm8k_train_1200.parquet
+    - artifacts/outcomes/mbpp_train_300.parquet
+  difficulty_labels: artifacts/difficulty/train_labels_3300.parquet
+  difficulty_probes: artifacts/difficulty/probes/train.parquet
+validation:
+  outcomes:
+    - artifacts/outcomes/gsm8k_validation.parquet
+    - artifacts/outcomes/mbpp_validation_v2.parquet
+  difficulty_labels: artifacts/difficulty/validation_labels.parquet
+  difficulty_probes: artifacts/difficulty/probes/validation.parquet
+trace_train_fraction: 0.8
+arrival_calibration: window_mean_v2
+sequence_length: 32
+train_episodes: 128
+validation_episodes: 48
+offered_load_levels: [0.6, 0.9, 1.2]
+deadline_s: 15.0
+memory_budget_mb: 28672.0
+epochs: 30
+batch_size: 8
+hidden_dim: 64
+latent_dim: 16
+beta: 0.01
+learning_rate: 0.0003
+patience: 8
+cpu_threads: 4

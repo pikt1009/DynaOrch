@@ -1,0 +1,10 @@
+seed: 20261028
+hidden_dim: 64
+head_variant: compressed
+candidate: 2
+grpo_epochs: 6
+groups_per_epoch: 16
+group_size: 4
+update_epochs: 8
+grpo_learning_rate: 0.001
+epsilon: 0.2

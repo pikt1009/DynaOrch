@@ -1,0 +1,26 @@
+# One-variable comparison: full inverse-frequency weights; no new data.
+seed: 2026
+epochs: 50
+batch_size: 32
+learning_rate: 0.0003
+weight_decay: 0.0001
+dropout: 0.1
+early_stopping_patience: 8
+min_delta: 0.0001
+
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+model_lock: "models/model_lock.json"
+embedding_batch_size: 64
+length_normalization_max: 2048
+classifier_type: "hierarchical"
+class_weighting: "inverse_frequency"
+selection_metric: "macro_f1"
+label_smoothing: 0.02
+
+underestimation_penalty: 0.0
+ordinal_target_smoothing: 0.0
+calibrate_decision_thresholds: false
+threshold_calibration_grid_size: 101
+threshold_calibration_passes: 4
+threshold_severe_underestimation_penalty: 0.0
+threshold_max_severe_underestimation_rate: 0.075
