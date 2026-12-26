@@ -1,0 +1,161 @@
+table,group,replicate_id,post_ot_pct,switches,unavail_s
+table3,Fixed residency,1,17.647058823529413,0,0.0
+table3,Fixed residency,2,11.224489795918368,0,0.0
+table3,Fixed residency,3,7.2727272727272725,0,0.0
+table3,Fixed residency,4,9.45945945945946,0,0.0
+table3,Fixed residency,5,5.555555555555555,0,0.0
+table3,Fixed residency,6,0.9900990099009901,0,0.0
+table3,Fixed residency,7,8.653846153846153,0,0.0
+table3,Fixed residency,8,16.483516483516482,0,0.0
+table3,Fixed residency,9,10.227272727272728,0,0.0
+table3,Fixed residency,10,13.636363636363635,0,0.0
+table3,Fixed residency,11,9.900990099009901,0,0.0
+table3,Fixed residency,12,36.08247422680412,0,0.0
+table3,Fixed residency,13,8.60215053763441,0,0.0
+table3,Fixed residency,14,0.0,0,0.0
+table3,Fixed residency,15,0.0,0,0.0
+table3,Fixed residency,16,9.090909090909092,0,0.0
+table3,Fixed residency,17,10.1010101010101,0,0.0
+table3,Fixed residency,18,0.0,0,0.0
+table3,Fixed residency,19,7.547169811320755,0,0.0
+table3,Fixed residency,20,10.526315789473683,0,0.0
+table3,Queue-threshold switching,1,78.82352941176471,3,33.74908646941185
+table3,Queue-threshold switching,2,86.73469387755102,3,33.74908646941185
+table3,Queue-threshold switching,3,68.18181818181817,3,33.74908646941185
+table3,Queue-threshold switching,4,85.13513513513513,3,33.74908646941185
+table3,Queue-threshold switching,5,78.88888888888889,3,33.74908646941185
+table3,Queue-threshold switching,6,37.62376237623762,5,53.790984965860844
+table3,Queue-threshold switching,7,74.03846153846155,3,33.74908646941185
+table3,Queue-threshold switching,8,81.31868131868131,3,33.74908646941185
+table3,Queue-threshold switching,9,52.27272727272727,5,53.790984965860844
+table3,Queue-threshold switching,10,78.4090909090909,3,33.74908646941185
+table3,Queue-threshold switching,11,81.1881188118812,3,33.74908646941185
+table3,Queue-threshold switching,12,54.63917525773196,5,53.790984965860844
+table3,Queue-threshold switching,13,75.26881720430107,3,33.74908646941185
+table3,Queue-threshold switching,14,71.5909090909091,3,33.74908646941185
+table3,Queue-threshold switching,15,61.95652173913043,3,33.74908646941185
+table3,Queue-threshold switching,16,73.73737373737373,3,33.74908646941185
+table3,Queue-threshold switching,17,48.484848484848484,3,33.74908646941185
+table3,Queue-threshold switching,18,72.44897959183673,3,33.74908646941185
+table3,Queue-threshold switching,19,73.58490566037736,3,33.74908646941185
+table3,Queue-threshold switching,20,77.89473684210526,3,33.74908646941185
+table3,Cost-aware without hysteresis,1,81.17647058823529,3,33.74908646941185
+table3,Cost-aware without hysteresis,2,86.73469387755102,3,33.74908646941185
+table3,Cost-aware without hysteresis,3,65.45454545454545,3,33.74908646941185
+table3,Cost-aware without hysteresis,4,83.78378378378379,3,33.74908646941185
+table3,Cost-aware without hysteresis,5,74.44444444444444,3,33.74908646941185
+table3,Cost-aware without hysteresis,6,49.504950495049506,3,33.74908646941185
+table3,Cost-aware without hysteresis,7,65.38461538461539,3,33.74908646941185
+table3,Cost-aware without hysteresis,8,81.31868131868131,3,33.74908646941185
+table3,Cost-aware without hysteresis,9,79.54545454545455,3,33.74908646941185
+table3,Cost-aware without hysteresis,10,76.13636363636364,3,33.74908646941185
+table3,Cost-aware without hysteresis,11,62.37623762376238,3,33.74908646941185
+table3,Cost-aware without hysteresis,12,72.16494845360825,3,33.74908646941185
+table3,Cost-aware without hysteresis,13,75.26881720430107,1,13.707187972962856
+table3,Cost-aware without hysteresis,14,64.77272727272727,3,33.74908646941185
+table3,Cost-aware without hysteresis,15,63.04347826086957,3,33.74908646941185
+table3,Cost-aware without hysteresis,16,68.68686868686868,3,33.74908646941185
+table3,Cost-aware without hysteresis,17,45.45454545454545,3,33.74908646941185
+table3,Cost-aware without hysteresis,18,72.44897959183673,3,33.74908646941185
+table3,Cost-aware without hysteresis,19,58.490566037735846,3,33.74908646941185
+table3,Cost-aware without hysteresis,20,77.89473684210526,1,13.707187972962856
+table3,Full cost-aware,1,83.52941176470588,1,13.707187972962856
+table3,Full cost-aware,2,86.73469387755102,3,33.74908646941185
+table3,Full cost-aware,3,65.45454545454545,3,33.74908646941185
+table3,Full cost-aware,4,83.78378378378379,3,33.74908646941185
+table3,Full cost-aware,5,74.44444444444444,3,33.74908646941185
+table3,Full cost-aware,6,74.25742574257426,1,13.707187972962856
+table3,Full cost-aware,7,71.15384615384616,1,13.707187972962856
+table3,Full cost-aware,8,81.31868131868131,3,33.74908646941185
+table3,Full cost-aware,9,79.54545454545455,3,33.74908646941185
+table3,Full cost-aware,10,76.13636363636364,3,33.74908646941185
+table3,Full cost-aware,11,82.17821782178217,1,13.707187972962856
+table3,Full cost-aware,12,72.16494845360825,3,33.74908646941185
+table3,Full cost-aware,13,75.26881720430107,1,13.707187972962856
+table3,Full cost-aware,14,64.77272727272727,3,33.74908646941185
+table3,Full cost-aware,15,63.04347826086957,3,33.74908646941185
+table3,Full cost-aware,16,61.61616161616161,3,33.74908646941185
+table3,Full cost-aware,17,45.45454545454545,3,33.74908646941185
+table3,Full cost-aware,18,69.38775510204081,3,33.74908646941185
+table3,Full cost-aware,19,58.490566037735846,3,33.74908646941185
+table3,Full cost-aware,20,77.89473684210526,1,13.707187972962856
+table4,Analytic queue-aware | Fixed,1,17.647058823529413,0,0.0
+table4,Analytic queue-aware | Fixed,2,11.224489795918368,0,0.0
+table4,Analytic queue-aware | Fixed,3,7.2727272727272725,0,0.0
+table4,Analytic queue-aware | Fixed,4,9.45945945945946,0,0.0
+table4,Analytic queue-aware | Fixed,5,5.555555555555555,0,0.0
+table4,Analytic queue-aware | Fixed,6,0.9900990099009901,0,0.0
+table4,Analytic queue-aware | Fixed,7,8.653846153846153,0,0.0
+table4,Analytic queue-aware | Fixed,8,16.483516483516482,0,0.0
+table4,Analytic queue-aware | Fixed,9,10.227272727272728,0,0.0
+table4,Analytic queue-aware | Fixed,10,13.636363636363635,0,0.0
+table4,Analytic queue-aware | Fixed,11,9.900990099009901,0,0.0
+table4,Analytic queue-aware | Fixed,12,36.08247422680412,0,0.0
+table4,Analytic queue-aware | Fixed,13,8.60215053763441,0,0.0
+table4,Analytic queue-aware | Fixed,14,0.0,0,0.0
+table4,Analytic queue-aware | Fixed,15,0.0,0,0.0
+table4,Analytic queue-aware | Fixed,16,9.090909090909092,0,0.0
+table4,Analytic queue-aware | Fixed,17,10.1010101010101,0,0.0
+table4,Analytic queue-aware | Fixed,18,0.0,0,0.0
+table4,Analytic queue-aware | Fixed,19,7.547169811320755,0,0.0
+table4,Analytic queue-aware | Fixed,20,10.526315789473683,0,0.0
+table4,Analytic queue-aware | Cost-aware,1,83.52941176470588,1,13.707187972962856
+table4,Analytic queue-aware | Cost-aware,2,86.73469387755102,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,3,67.27272727272727,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,4,83.78378378378379,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,5,68.88888888888889,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,6,74.25742574257426,1,13.707187972962856
+table4,Analytic queue-aware | Cost-aware,7,64.42307692307693,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,8,81.31868131868131,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,9,79.54545454545455,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,10,76.13636363636364,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,11,82.17821782178217,1,13.707187972962856
+table4,Analytic queue-aware | Cost-aware,12,75.25773195876289,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,13,75.26881720430107,1,13.707187972962856
+table4,Analytic queue-aware | Cost-aware,14,64.77272727272727,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,15,64.13043478260869,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,16,68.68686868686868,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,17,50.505050505050505,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,18,71.42857142857143,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,19,55.660377358490564,3,33.74908646941185
+table4,Analytic queue-aware | Cost-aware,20,80.0,1,13.707187972962856
+table4,DynaOrch fast path | Fixed,1,17.647058823529413,0,0.0
+table4,DynaOrch fast path | Fixed,2,11.224489795918368,0,0.0
+table4,DynaOrch fast path | Fixed,3,7.2727272727272725,0,0.0
+table4,DynaOrch fast path | Fixed,4,9.45945945945946,0,0.0
+table4,DynaOrch fast path | Fixed,5,5.555555555555555,0,0.0
+table4,DynaOrch fast path | Fixed,6,0.9900990099009901,0,0.0
+table4,DynaOrch fast path | Fixed,7,8.653846153846153,0,0.0
+table4,DynaOrch fast path | Fixed,8,16.483516483516482,0,0.0
+table4,DynaOrch fast path | Fixed,9,10.227272727272728,0,0.0
+table4,DynaOrch fast path | Fixed,10,13.636363636363635,0,0.0
+table4,DynaOrch fast path | Fixed,11,9.900990099009901,0,0.0
+table4,DynaOrch fast path | Fixed,12,36.08247422680412,0,0.0
+table4,DynaOrch fast path | Fixed,13,8.60215053763441,0,0.0
+table4,DynaOrch fast path | Fixed,14,0.0,0,0.0
+table4,DynaOrch fast path | Fixed,15,0.0,0,0.0
+table4,DynaOrch fast path | Fixed,16,9.090909090909092,0,0.0
+table4,DynaOrch fast path | Fixed,17,10.1010101010101,0,0.0
+table4,DynaOrch fast path | Fixed,18,0.0,0,0.0
+table4,DynaOrch fast path | Fixed,19,7.547169811320755,0,0.0
+table4,DynaOrch fast path | Fixed,20,10.526315789473683,0,0.0
+table4,DynaOrch fast path | Cost-aware,1,83.52941176470588,1,13.707187972962856
+table4,DynaOrch fast path | Cost-aware,2,86.73469387755102,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,3,65.45454545454545,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,4,83.78378378378379,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,5,74.44444444444444,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,6,74.25742574257426,1,13.707187972962856
+table4,DynaOrch fast path | Cost-aware,7,71.15384615384616,1,13.707187972962856
+table4,DynaOrch fast path | Cost-aware,8,81.31868131868131,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,9,79.54545454545455,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,10,76.13636363636364,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,11,82.17821782178217,1,13.707187972962856
+table4,DynaOrch fast path | Cost-aware,12,72.16494845360825,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,13,75.26881720430107,1,13.707187972962856
+table4,DynaOrch fast path | Cost-aware,14,64.77272727272727,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,15,63.04347826086957,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,16,61.61616161616161,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,17,45.45454545454545,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,18,69.38775510204081,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,19,58.490566037735846,3,33.74908646941185
+table4,DynaOrch fast path | Cost-aware,20,77.89473684210526,1,13.707187972962856

@@ -1,0 +1,46 @@
+{
+  "test_unique": 1819,
+  "n": 5457,
+  "overlap": 0,
+  "seed": [
+    2026,
+    2027,
+    2028
+  ],
+  "configs": {
+    "paper": {
+      "H": 4,
+      "N": 32,
+      "w_L": 0.03,
+      "q_bonus": 0.0,
+      "lam0": 0.15,
+      "eta": 0.45,
+      "delta_dl": 0.2,
+      "beta_b": 0.9,
+      "eta_lam": 0.03,
+      "future_w": 0.35,
+      "s_rssm_w": 0.15,
+      "temp_ot": 1.5,
+      "l_tail_mult": 1.0,
+      "res_scale": 0.5
+    },
+    "fitopt": {
+      "H": 4,
+      "N": 32,
+      "w_L": 0.03,
+      "q_bonus": 0.0,
+      "lam0": 0.15,
+      "eta": 0.45,
+      "delta_dl": 0.2,
+      "beta_b": 0.9,
+      "eta_lam": 0.03,
+      "future_w": 0.5,
+      "s_rssm_w": 0.5,
+      "temp_ot": 2.25,
+      "l_tail_mult": 1.0,
+      "res_scale": 0.5
+    }
+  },
+  "sha": "f65107b8e5bc5be1705bd9f55a02f0004f1f01574d49c187bbcaa96029a99d6b",
+  "note": "Previously evaluated heldout set. Same frozen RSSM-trained proposer. Seeds vary rollout noise, not predictors."
+}

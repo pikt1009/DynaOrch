@@ -13,13 +13,14 @@ dist/
 venv/
 env/
 
-# Datasets, model weights, checkpoints, and binary artifacts (excluded by design)
+# Datasets, model weights, checkpoints, and binary artifacts (distributed via Release v1.0.0)
 /data/
 /datasets/
 /artifacts/
 /checkpoints/
 /runs/
 /models/
+/release_data/
 *.pt
 *.pth
 *.bin
@@ -36,12 +37,16 @@ env/
 *.pickle
 *.npy
 *.npz
-*.csv
 *.zip
 *.tar
 *.tar.gz
 *.tgz
 *.whl
+
+# Allow verified manuscript summary CSVs and figure plotting CSVs
+*.csv
+!results/**/*.csv
+!experiments/figures/**/*.csv
 
 # Figures, logs, and temporary outputs
 *.log

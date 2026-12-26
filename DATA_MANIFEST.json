@@ -1,0 +1,86 @@
+{
+  "repository": "https://github.com/pikt1009/DynaOrch",
+  "release_tag": "v1.0.0",
+  "release_url": "https://github.com/pikt1009/DynaOrch/releases/tag/v1.0.0",
+  "checksums_url": "https://github.com/pikt1009/DynaOrch/releases/download/v1.0.0/SHA256SUMS.txt",
+  "total_size_bytes": 59633913,
+  "total_size_mb": 56.87,
+  "assets": [
+    {
+      "id": "01",
+      "filename": "01_trained_checkpoints.tar.gz",
+      "url": "https://github.com/pikt1009/DynaOrch/releases/download/v1.0.0/01_trained_checkpoints.tar.gz",
+      "size_bytes": 7141708,
+      "size_mb": 6.81,
+      "sha256": "802f6fbeda28fa4cb72e898425329b59b9a37839bb490f4a58198929f35055ce",
+      "description": "Trained RSSM world model, GRPO shortlist proposer (actor.pt / exact_seed2026), calibrated difficulty & probe models (final_v6, stage2_probe_guarded), visual world model/residual, and MixLLM baseline checkpoint.",
+      "covers": "Tables 4–14; Figures 5–12 (frozen model weights)"
+    },
+    {
+      "id": "02",
+      "filename": "02_gpu_profiles_and_inputs.tar.gz",
+      "url": "https://github.com/pikt1009/DynaOrch/releases/download/v1.0.0/02_gpu_profiles_and_inputs.tar.gz",
+      "size_bytes": 13641808,
+      "size_mb": 13.01,
+      "sha256": "c8fe424c7abc5f344b0eadc4fe95eaf61e2cfacdff37cdf4590f04c5b3448b97",
+      "description": "Measured RTX 4080 Super (32 GB vGPU) latency/memory profiles, GSM8K & MBPP per-tier GPU outcome parquets, full dispatch & semantic feature tensors, GRPO init inputs, and formal residency load/warmup telemetry JSONs.",
+      "covers": "Table 3 (GPU telemetry); Tables 4–11; Figures 5–12"
+    },
+    {
+      "id": "03",
+      "filename": "03_visual_rsvqa_and_baselines_raw.tar.gz",
+      "url": "https://github.com/pikt1009/DynaOrch/releases/download/v1.0.0/03_visual_rsvqa_and_baselines_raw.tar.gz",
+      "size_bytes": 1221445,
+      "size_mb": 1.16,
+      "sha256": "6cf68acf5907dadbad54491e51ae4ca8e237e02ca0f2f331abb69965b6c65cc0",
+      "description": "RSVQA-LR validation/test replay tensors, per-decision parquets, visual profile pairs, BEST-Route raw sample JSONLs, and HybridFlow subtask parent profiles.",
+      "covers": "Table 5 (HybridFlow); Table 6 (RSVQA-LR visual stress)"
+    },
+    {
+      "id": "04",
+      "filename": "04_raw_replay_traces_and_parquets.tar.gz",
+      "url": "https://github.com/pikt1009/DynaOrch/releases/download/v1.0.0/04_raw_replay_traces_and_parquets.tar.gz",
+      "size_bytes": 6484882,
+      "size_mb": 6.18,
+      "sha256": "ca723eb3e823bce73bc9a5a27aca7f6440cb69bb257cc47e4c1a685674706a7e",
+      "description": "Per-request raw replay outputs (historical holdout seeds 2026–2028, Analytic, Online LP, common text/GSM8K/visual s32 parquets, ablation outputs, whole-trace parent records, XSTest live drafts, and supplement branch-level CSV/parquet logs).",
+      "covers": "Tables 4–14; Figures 5–12 (raw per-request verification)"
+    },
+    {
+      "id": "05",
+      "filename": "05_benchmarks_processed_splits.tar.gz",
+      "url": "https://github.com/pikt1009/DynaOrch/releases/download/v1.0.0/05_benchmarks_processed_splits.tar.gz",
+      "size_bytes": 28067437,
+      "size_mb": 26.77,
+      "sha256": "aea77d3f037114347e95cb29047306a2a7a92a1bb2d428e46d05dfca920122d3",
+      "description": "Processed GSM8K, MBPP, and BurstGPT arrival-trace splits plus difficulty labels, probe caches, routing replay artifacts, and world-model training replay tensors.",
+      "covers": "Offline training & split reproducibility (Tables 3–5, 7–9)"
+    },
+    {
+      "id": "06",
+      "filename": "06_frozen_predictor_audit_bundle.tar.gz",
+      "url": "https://github.com/pikt1009/DynaOrch/releases/download/v1.0.0/06_frozen_predictor_audit_bundle.tar.gz",
+      "size_bytes": 3076633,
+      "size_mb": 2.93,
+      "sha256": "df265aae5eb6e3ccb71d41960e719d83a964b122f48c68cfcce3087528cef4d1",
+      "description": "Frozen test workload tensor, workload metadata, quality reference JSON, and summary files for the closed-loop historical holdout audit.",
+      "covers": "Table 4; Figure 5 (closed-loop holdout verification)"
+    }
+  ],
+  "upstream_public_models": [
+    { "name": "Qwen/Qwen3-0.6B", "url": "https://huggingface.co/Qwen/Qwen3-0.6B" },
+    { "name": "Qwen/Qwen3-1.7B", "url": "https://huggingface.co/Qwen/Qwen3-1.7B" },
+    { "name": "Qwen/Qwen3-4B", "url": "https://huggingface.co/Qwen/Qwen3-4B" },
+    { "name": "Qwen/Qwen3-8B", "url": "https://huggingface.co/Qwen/Qwen3-8B" },
+    { "name": "Qwen/Qwen3-VL-2B-Instruct", "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct" },
+    { "name": "Qwen/Qwen3-VL-4B-Instruct", "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct" },
+    { "name": "Qwen/Qwen3Guard-Gen-0.6B", "url": "https://huggingface.co/Qwen/Qwen3Guard-Gen-0.6B" }
+  ],
+  "upstream_public_benchmarks": [
+    { "name": "GSM8K", "url": "https://github.com/openai/grade-school-math" },
+    { "name": "MBPP", "url": "https://github.com/google-research/google-research/tree/master/mbpp" },
+    { "name": "RSVQA-LR", "url": "https://rsvqa.sylvainlobry.com/" },
+    { "name": "XSTest", "url": "https://github.com/paul-rottger/xstest" },
+    { "name": "BurstGPT", "url": "https://github.com/HPMLL/BurstGPT" }
+  ]
+}

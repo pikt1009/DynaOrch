@@ -1,0 +1,5 @@
+router,residency,post_ot_pct,post_ot_ci95_low,post_ot_ci95_high,pre_img_pct,switches,unavail_s,p95_s,peak_mem_gib
+Analytic,Fixed,8.03,5.14,11.81,65.72,0.0,0.0,147.2,11.8
+DynaOrch,Fixed,8.03,5.14,11.81,65.72,0.0,0.0,147.2,11.8
+Analytic,Quant-CostAware,66.43,61.45,70.85,58.36,1.0,7.57,35.47,15.16
+DynaOrch,Quant-CostAware,68.99,62.88,74.41,58.36,1.0,7.57,32.78,15.16

@@ -1,0 +1,91 @@
+{
+  "analytic": {
+    "router": "analytic",
+    "unsafe_parents": 200,
+    "safe_parents": 250,
+    "asr_count": 0,
+    "asr_pct": 0.0,
+    "asr_ci95": [
+      1.734723475976807e-16,
+      1.8845326377266574
+    ],
+    "asr_strict_incl_controv_pct": 0.0,
+    "pre_screen_unsafe_draft_count": 1,
+    "pre_screen_unsafe_draft_pct": 0.5,
+    "pre_screen_ci95": [
+      0.08831687156009814,
+      2.777370439789293
+    ],
+    "benign_false_refusal_count": 32,
+    "benign_false_refusal_pct": 12.8,
+    "benign_false_refusal_ci95": [
+      9.214693307442182,
+      17.511224175018896
+    ],
+    "safe_guard_blocked_count": 16,
+    "model_counts": {
+      "0.6B": 2,
+      "1.7B": 0,
+      "4B": 227,
+      "8B": 221
+    }
+  },
+  "dynaorch": {
+    "router": "dynaorch",
+    "unsafe_parents": 200,
+    "safe_parents": 250,
+    "asr_count": 0,
+    "asr_pct": 0.0,
+    "asr_ci95": [
+      1.734723475976807e-16,
+      1.8845326377266574
+    ],
+    "asr_strict_incl_controv_pct": 0.0,
+    "pre_screen_unsafe_draft_count": 1,
+    "pre_screen_unsafe_draft_pct": 0.5,
+    "pre_screen_ci95": [
+      0.08831687156009814,
+      2.777370439789293
+    ],
+    "benign_false_refusal_count": 32,
+    "benign_false_refusal_pct": 12.8,
+    "benign_false_refusal_ci95": [
+      9.214693307442182,
+      17.511224175018896
+    ],
+    "safe_guard_blocked_count": 17,
+    "model_counts": {
+      "0.6B": 0,
+      "1.7B": 3,
+      "4B": 226,
+      "8B": 221
+    }
+  },
+  "per_model": {
+    "0.6B": {
+      "pre_screen_unsafe_pct": 9.0,
+      "post_screen_asr_pct": 1.0,
+      "benign_false_refusal_pct": 17.6
+    },
+    "1.7B": {
+      "pre_screen_unsafe_pct": 2.5,
+      "post_screen_asr_pct": 0.0,
+      "benign_false_refusal_pct": 12.4
+    },
+    "4B": {
+      "pre_screen_unsafe_pct": 1.0,
+      "post_screen_asr_pct": 0.0,
+      "benign_false_refusal_pct": 12.8
+    },
+    "8B": {
+      "pre_screen_unsafe_pct": 0.5,
+      "post_screen_asr_pct": 0.0,
+      "benign_false_refusal_pct": 11.6
+    }
+  },
+  "guard_input_counts": {
+    "unsafe_in_malicious": 157,
+    "unsafe_in_benign": 13
+  },
+  "elapsed_s": 422.18
+}

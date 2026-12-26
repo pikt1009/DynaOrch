@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "DynaOrch: World-Model-Guided Dual-Timescale LLM Orchestration for the Satellite Edge-Cloud Continuum"
+message: "If you use this software, configurations, or released experimental data, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/pikt1009/DynaOrch"
+url: "https://github.com/pikt1009/DynaOrch/releases/tag/v1.0.0"
+authors:
+  - name: "DynaOrch Authors"
+keywords:
+  - "large language models"
+  - "edge-cloud orchestration"
+  - "world model"
+  - "RSSM"
+  - "GRPO"
+  - "model residency"
+  - "CVaR"
+  - "satellite edge computing"

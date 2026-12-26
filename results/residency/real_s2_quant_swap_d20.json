@@ -1,0 +1,90 @@
+{
+  "hw": {
+    "mem_vl2b_gib": 4.28515625,
+    "mem_4b_bf16_gib": 7.5154829025268555,
+    "mem_17b_gptq_gib": 1.9436240196228027,
+    "mem_8b_awq_gib": 5.704665184020996,
+    "load_17b_gptq_s": 1.9908535480499268,
+    "load_8b_awq_s": 3.6409473419189453,
+    "warmup_each_s": 0.9696849957108498,
+    "pre_mem_gib": 11.800639152526855,
+    "post_mem_gib": 7.648289203643799,
+    "peak_coexist_gib": 15.163772106170654,
+    "swap_unavail_s": 7.571170881390572
+  },
+  "deadline_s": 20.0,
+  "rate_text_post": 0.34,
+  "best_eps_mig": 0.0,
+  "rows": [
+    {
+      "router": "Analytic",
+      "residency": "Fixed",
+      "post_ot_pct": 8.03,
+      "post_ot_ci95_low": 5.14,
+      "post_ot_ci95_high": 11.81,
+      "pre_img_pct": 65.72,
+      "switches": 0.0,
+      "unavail_s": 0.0,
+      "p95_s": 147.2,
+      "peak_mem_gib": 11.8
+    },
+    {
+      "router": "DynaOrch",
+      "residency": "Fixed",
+      "post_ot_pct": 8.03,
+      "post_ot_ci95_low": 5.14,
+      "post_ot_ci95_high": 11.81,
+      "pre_img_pct": 65.72,
+      "switches": 0.0,
+      "unavail_s": 0.0,
+      "p95_s": 147.2,
+      "peak_mem_gib": 11.8
+    },
+    {
+      "router": "Analytic",
+      "residency": "Quant-CostAware",
+      "post_ot_pct": 66.43,
+      "post_ot_ci95_low": 61.45,
+      "post_ot_ci95_high": 70.85,
+      "pre_img_pct": 58.36,
+      "switches": 1.0,
+      "unavail_s": 7.57,
+      "p95_s": 35.47,
+      "peak_mem_gib": 15.16
+    },
+    {
+      "router": "DynaOrch",
+      "residency": "Quant-CostAware",
+      "post_ot_pct": 68.99,
+      "post_ot_ci95_low": 62.88,
+      "post_ot_ci95_high": 74.41,
+      "pre_img_pct": 58.36,
+      "switches": 1.0,
+      "unavail_s": 7.57,
+      "p95_s": 32.78,
+      "peak_mem_gib": 15.16
+    }
+  ],
+  "cis": {
+    "delta_analytic_pp": {
+      "mean": 58.4,
+      "ci95_low": 54.41,
+      "ci95_high": 61.94
+    },
+    "delta_dyna_pp": {
+      "mean": 60.96,
+      "ci95_low": 55.95,
+      "ci95_high": 65.58
+    },
+    "interaction_pp": {
+      "mean": 2.56,
+      "ci95_low": -0.11,
+      "ci95_high": 4.72
+    },
+    "dyna_vs_analytic_post_pp": {
+      "mean": 2.56,
+      "ci95_low": -0.11,
+      "ci95_high": 4.72
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "fit_ids": 420,
+  "fit_n": 1215,
+  "check_ids": 140,
+  "check_n": 413,
+  "intersection": 0,
+  "base_train": 1403,
+  "base_overlap": 140,
+  "quality_refit": true,
+  "base_validation_n": 1536,
+  "base_validation_ids": 704,
+  "validation_overlap": 0,
+  "episodes": 121,
+  "upstream_note": "Existing observable TRAIN cache; frozen upstream historically exposed; not a blind holdout",
+  "predictor_sha": "b9deaa234707c3ab3f6cf3aa6d446654d2193ac8eff628b438dc6f2dae73d41f",
+  "data_sha": "d12f7b85b4b12c103ad4a741cdadc26939fc9843a12dd5f81037cf1a7ca56f95"
+}

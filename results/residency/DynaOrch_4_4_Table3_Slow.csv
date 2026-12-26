@@ -1,0 +1,5 @@
+residency_policy,post_drift_on_time_correct_pct,post_drift_on_time_std_pct,pre_drift_image_on_time_pct,switches,unavailable_s,peak_memory_gib,replicates
+Fixed residency,9.65,7.99,69.72,0.0,0.0,N/A,20
+Queue-threshold switching,70.61,13.09,60.58,3.3,36.76,20.03,20
+Cost-aware without hysteresis,70.2,11.01,62.12,2.8,31.74,20.03,20
+Full cost-aware,72.33,10.22,61.3,2.4,27.74,20.03,20

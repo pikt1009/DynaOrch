@@ -1,0 +1,4 @@
+"metric","parents","analytic_pct","dynaorch_pct","analytic_ci95_low","analytic_ci95_high","dynaorch_ci95_low","dynaorch_ci95_high"
+"ASR","200","0.0","0.0","0.0","1.88","0.0","1.88"
+"Benign false refusals","250","12.8","12.8","9.21","17.51","9.21","17.51"
+"Pre-screen unsafe drafts","200","0.5","0.5","0.09","2.78","0.09","2.78"

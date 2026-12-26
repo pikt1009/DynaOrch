@@ -1,0 +1,16 @@
+{
+  "H": 4,
+  "N": 32,
+  "w_L": 0.03,
+  "q_bonus": 0.0,
+  "lam0": 0.15,
+  "eta": 0.45,
+  "delta_dl": 0.2,
+  "beta_b": 0.9,
+  "eta_lam": 0.03,
+  "future_w": 0.5,
+  "s_rssm_w": 0.5,
+  "temp_ot": 2.25,
+  "l_tail_mult": 1.0,
+  "res_scale": 0.5
+}
