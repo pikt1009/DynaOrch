@@ -1,6 +1,6 @@
 # DynaOrch
 
-**DynaOrch: World-Model-Guided Dual-Timescale LLM Orchestration for the Satellite Edge–Cloud Continuum**
+**DynaOrch: Dual-Timescale Predictive Orchestration for Edge--Cloud Large Language Model Serving**
 
 This repository provides the **complete source code, configurations, experiment runners, manuscript result tables, standalone figure-plotting suite, and direct download links to all raw replay data, GPU profiling tables, processed benchmark splits, and trained checkpoints** needed to reproduce the results reported in the manuscript.
 
